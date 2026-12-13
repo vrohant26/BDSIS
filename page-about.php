@@ -367,7 +367,7 @@ get_header();
 				</div>
 				<div class="about-purpose-text">
 					<h3 class="about-purpose-subtitle">Our Vision</h3>
-					<p class="about-purpose-body">To nurture generations of thoughtful, capable, and compassionate individuals who thrive in a changing world and contribute meaningfully to society.</p>
+					<p class="about-purpose-body">B.D. Somani International School will be a beacon of meaningful and authentic learning that empowers students with the skills, attitudes and flexibility necessary to tackle the challenges and opportunities of an ever-changing world.</p>
 				</div>
 			</div>
 
@@ -378,7 +378,7 @@ get_header();
 				</div>
 				<div class="about-purpose-text">
 					<h3 class="about-purpose-subtitle">Our Mission</h3>
-					<p class="about-purpose-body">To provide an internationally recognised education that nurtures intellectual curiosity, personal growth, and strong character. Every learning experience is designed to help students realise their potential and embrace lifelong learning.</p>
+					<p class="about-purpose-body">B.D. Somani International School offers its students an internationally recognised curriculum in an Indian setting. The school focuses on the social as well as intellectual development of the students to equip them to take their place in the global community of the 21st century. In an atmosphere that values academic excellence, the school seeks to encourage respect for individuality and self-awareness. At B.D. Somani, we aim to nurture and develop the potential of each of our students and to prepare them to become dynamic, caring and productive members of a democratic and interdependent society.</p>
 				</div>
 			</div>
 
